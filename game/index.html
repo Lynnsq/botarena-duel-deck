@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BotArena · Duel Deck — Replayable Sealed-Bid Duel Arena</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect x='2' y='2' width='24' height='24' rx='6' fill='%23131C2E' stroke='%2338BDF8' stroke-width='2'/%3E%3Cpath d='M7 19L12 9L15 15L18 11L21 19' fill='none' stroke='%23F59E0B' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="app" class="app-shell">
+      <header class="topbar">
+        <div class="brand">
+          <svg class="brand-icon" viewBox="0 0 28 28" width="24" height="24" aria-hidden="true">
+            <rect x="2" y="2" width="24" height="24" rx="6" fill="#131C2E" stroke="#38BDF8" stroke-width="2" />
+            <path d="M7 19L12 9L15 15L18 11L21 19" fill="none" stroke="#F59E0B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="12" cy="9" r="2" fill="#38BDF8" />
+            <circle cx="21" cy="19" r="2" fill="#10B981" />
+          </svg>
+          <span class="brand-name">BotArena</span><span class="brand-sub">Duel Deck</span>
+        </div>
+
+        <nav class="tabs" role="tablist" aria-label="BotArena screens">
+          <button class="tab-btn" data-tab="arena" role="tab">1. Arena</button>
+          <button class="tab-btn" data-tab="replay" role="tab">2. Replay</button>
+          <button class="tab-btn" data-tab="leaderboard" role="tab">3. Leaderboard</button>
+          <button class="tab-btn" data-tab="compare" role="tab">4. Compare</button>
+          <button class="tab-btn" data-tab="developer" role="tab">5. Developer</button>
+        </nav>
+
+        <div class="rules-pill" title="Fixed sealed-bid delivery order rules">
+          <span>30 Orders</span>
+          <span class="dot">·</span>
+          <span>24 Cap</span>
+          <span class="dot">·</span>
+          <span>Cost 3/u</span>
+          <span class="dot">·</span>
+          <span>Seat A Tie</span>
+        </div>
+      </header>
+
+      <main id="screen-root" class="screen-root"></main>
+    </div>
+
+    <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>
